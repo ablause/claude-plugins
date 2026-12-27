@@ -1,0 +1,8 @@
+{
+  "name": "text-replacements",
+  "version": "0.1.0",
+  "author": { "name": "Alexandre Blause" },
+  "description": "Your macOS Text Replacements, working in the Claude Code prompt: type a shortcut and a space, get the full text",
+  "license": "MIT",
+  "repository": "https://github.com/ablause/claude-plugins"
+}

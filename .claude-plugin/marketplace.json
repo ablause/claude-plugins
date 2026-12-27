@@ -1,0 +1,17 @@
+{
+  "name": "ablause",
+  "owner": { "name": "Alexandre Blause" },
+  "description": "Claude Code plugins by Alexandre Blause",
+  "plugins": [
+    {
+      "name": "machine-locks",
+      "source": { "source": "url", "url": "https://github.com/ablause/machine-locks.git" },
+      "description": "Parallel Claude Code sessions take turns on a simulator, an emulator, a port or a heavy build"
+    },
+    {
+      "name": "text-replacements",
+      "source": "./plugins/text-replacements",
+      "description": "Your macOS Text Replacements, working in the Claude Code prompt"
+    }
+  ]
+}
