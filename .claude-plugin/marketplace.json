@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "machine-locks",
-      "source": { "source": "url", "url": "https://github.com/ablause/machine-locks.git" },
+      "source": { "source": "url", "url": "https://github.com/ablause/machine-locks.git", "sha": "ae948a0dff769b2e81283f2e898d4cbe6799233a" },
       "description": "Parallel Claude Code sessions take turns on a simulator, an emulator, a port or a heavy build"
     },
     {
