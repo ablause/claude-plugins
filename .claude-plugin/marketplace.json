@@ -4,8 +4,8 @@
   "description": "Claude Code plugins by Alexandre Blause",
   "plugins": [
     {
-      "name": "machine-locks",
-      "source": { "source": "url", "url": "https://github.com/ablause/machine-locks.git", "sha": "ae948a0dff769b2e81283f2e898d4cbe6799233a" },
+      "name": "agents-take-turns",
+      "source": { "source": "url", "url": "https://github.com/ablause/agents-take-turns.git" },
       "description": "Parallel Claude Code sessions take turns on a simulator, an emulator, a port or a heavy build"
     },
     {
@@ -13,5 +13,6 @@
       "source": "./plugins/text-replacements",
       "description": "Your macOS Text Replacements, working in the Claude Code prompt"
     }
-  ]
+  ],
+  "renames": { "machine-locks": "agents-take-turns" }
 }
